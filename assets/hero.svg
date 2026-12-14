@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" fill="none" role="img" aria-label="Abdur Rafay - Full Stack and AI Engineer">
+  <defs>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#C7D2FE"/>
+      <stop offset="35%"  stop-color="#67E8F9"/>
+      <stop offset="70%"  stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#5EEAD4"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="35%"  stop-color="#22D3EE" stop-opacity=".85"/>
+      <stop offset="65%"  stop-color="#818CF8" stop-opacity=".85"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="o1"><stop offset="0%" stop-color="#4F46E5" stop-opacity=".85"/><stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/></radialGradient>
+    <radialGradient id="o2"><stop offset="0%" stop-color="#06B6D4" stop-opacity=".70"/><stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/></radialGradient>
+    <radialGradient id="o3"><stop offset="0%" stop-color="#A855F7" stop-opacity=".60"/><stop offset="100%" stop-color="#A855F7" stop-opacity="0"/></radialGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#9BB4FF" stroke-opacity=".14" stroke-width="1"/>
+    </pattern>
+
+    <linearGradient id="gridFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff" stop-opacity=".9"/>
+      <stop offset="70%" stop-color="#fff" stop-opacity=".15"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="gridMask"><rect width="1200" height="340" fill="url(#gridFade)"/></mask>
+
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="52"/>
+    </filter>
+    <filter id="glow" x="-45%" y="-45%" width="190%" height="190%">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feComponentTransfer in="b" result="b2"><feFuncA type="linear" slope=".55"/></feComponentTransfer>
+      <feMerge><feMergeNode in="b2"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="dotGlow" x="-300%" y="-300%" width="700%" height="700%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <clipPath id="frame"><rect width="1200" height="340" rx="18"/></clipPath>
+
+    <style>
+      .mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,"DejaVu Sans Mono",monospace}
+      .drift1{animation:d1 14s ease-in-out infinite}
+      .drift2{animation:d2 17s ease-in-out infinite}
+      .drift3{animation:d3 20s ease-in-out infinite}
+      @keyframes d1{0%,100%{transform:translate(0,0)}50%{transform:translate(70px,26px)}}
+      @keyframes d2{0%,100%{transform:translate(0,0)}50%{transform:translate(-60px,34px)}}
+      @keyframes d3{0%,100%{transform:translate(0,0)}50%{transform:translate(40px,-28px)}}
+      .scan{animation:scan 7s linear infinite}
+      @keyframes scan{0%{transform:translateY(-30px);opacity:0}8%{opacity:.75}92%{opacity:.75}100%{transform:translateY(360px);opacity:0}}
+      .pulse{animation:pulse 2.1s ease-in-out infinite}
+      @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+      .rise{opacity:0;animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+      @keyframes rise{to{opacity:1;transform:translateY(0)}}
+      .r1{animation-delay:.05s;transform:translateY(14px)}
+      .r2{animation-delay:.25s;transform:translateY(14px)}
+      .r3{animation-delay:.45s;transform:translateY(14px)}
+      .r4{animation-delay:.65s;transform:translateY(14px)}
+      .bar{animation:bar 2.6s ease-in-out infinite}
+      @keyframes bar{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+      @media (prefers-reduced-motion:reduce){
+        .drift1,.drift2,.drift3,.scan,.pulse,.bar{animation:none}
+        .rise{animation:none;opacity:1;transform:none}
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="340" fill="#06060A"/>
+
+    <g filter="url(#soft)">
+      <ellipse class="drift1" cx="215" cy="70"  rx="300" ry="190" fill="url(#o1)"/>
+      <ellipse class="drift2" cx="990" cy="60"  rx="270" ry="170" fill="url(#o2)"/>
+      <ellipse class="drift3" cx="640" cy="330" rx="330" ry="160" fill="url(#o3)"/>
+    </g>
+
+    <rect width="1200" height="340" fill="url(#grid)" mask="url(#gridMask)"/>
+    <rect width="1200" height="340" fill="#06060A" opacity=".30"/>
+
+    <!-- scanning beam -->
+    <g class="scan"><rect width="1200" height="2" fill="url(#lineGrad)" opacity=".8"/></g>
+
+    <!-- corner brackets -->
+    <g stroke="#22D3EE" stroke-opacity=".55" stroke-width="2" fill="none">
+      <path d="M26 58V32a6 6 0 016-6h26"/>
+      <path d="M1174 58V32a6 6 0 00-6-6h-26"/>
+      <path d="M26 282v26a6 6 0 006 6h26"/>
+      <path d="M1174 282v26a6 6 0 01-6 6h-26"/>
+    </g>
+
+    <!-- status chip -->
+    <g class="rise r1">
+      <rect x="64" y="56" width="236" height="30" rx="15" fill="#FFFFFF" fill-opacity=".055" stroke="#FFFFFF" stroke-opacity=".12"/>
+      <circle class="pulse" cx="83" cy="71" r="4" fill="#34D399" filter="url(#dotGlow)"/>
+      <text class="mono" x="97" y="76" font-size="12.5" letter-spacing="1.6" fill="#B9C2D6">OPEN TO OPPORTUNITIES</text>
+    </g>
+
+    <!-- name -->
+    <g class="rise r2">
+      <text class="mono" x="62" y="168" font-size="62" font-weight="700" letter-spacing="-1"
+            fill="url(#nameGrad)" filter="url(#glow)">ABDUR RAFAY</text>
+    </g>
+
+    <!-- role -->
+    <g class="rise r3">
+      <text class="mono" x="66" y="206" font-size="19" letter-spacing=".5" fill="#8FA0BF">
+        <tspan fill="#22D3EE">&#8250;</tspan> Full&#8209;Stack Developer <tspan fill="#4B5568">//</tspan> AI Systems <tspan fill="#4B5568">//</tspan> Mobile
+      </text>
+    </g>
+
+    <!-- meta -->
+    <g class="rise r4">
+      <text class="mono" x="66" y="248" font-size="14" letter-spacing=".3" fill="#636C7E">
+        Shenzhen, China <tspan fill="#2F3745">|</tspan> Software Technology @ SUIT <tspan fill="#2F3745">|</tspan> raafeeydev.vercel.app
+      </text>
+      <rect x="66" y="272" width="190" height="2" rx="1" fill="url(#lineGrad)"/>
+    </g>
+
+    <!-- right-side equaliser motif -->
+    <g transform="translate(980 196)" opacity=".85">
+      <g fill="#22D3EE" fill-opacity=".55">
+        <rect class="bar" x="0"   y="-40" width="5" height="80" rx="2.5" style="animation-delay:0s"    transform-origin="2.5px 0"/>
+        <rect class="bar" x="16"  y="-40" width="5" height="80" rx="2.5" style="animation-delay:.18s"  transform-origin="18.5px 0"/>
+        <rect class="bar" x="32"  y="-40" width="5" height="80" rx="2.5" style="animation-delay:.36s"  transform-origin="34.5px 0"/>
+      </g>
+      <g fill="#818CF8" fill-opacity=".55">
+        <rect class="bar" x="48"  y="-40" width="5" height="80" rx="2.5" style="animation-delay:.54s"  transform-origin="50.5px 0"/>
+        <rect class="bar" x="64"  y="-40" width="5" height="80" rx="2.5" style="animation-delay:.72s"  transform-origin="66.5px 0"/>
+        <rect class="bar" x="80"  y="-40" width="5" height="80" rx="2.5" style="animation-delay:.90s"  transform-origin="82.5px 0"/>
+      </g>
+      <g fill="#A855F7" fill-opacity=".50">
+        <rect class="bar" x="96"  y="-40" width="5" height="80" rx="2.5" style="animation-delay:1.08s" transform-origin="98.5px 0"/>
+        <rect class="bar" x="112" y="-40" width="5" height="80" rx="2.5" style="animation-delay:1.26s" transform-origin="114.5px 0"/>
+      </g>
+    </g>
+
+    <rect width="1200" height="340" rx="18" fill="none" stroke="#FFFFFF" stroke-opacity=".10"/>
+  </g>
+</svg>
