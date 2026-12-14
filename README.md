@@ -48,46 +48,19 @@ Most of what you see below started as a real problem someone actually had.
 
 **Languages**
 
-<img src="https://img.shields.io/badge/TypeScript-0B0E14?style=flat-square&logo=typescript&logoColor=3178C6" />
-<img src="https://img.shields.io/badge/JavaScript-0B0E14?style=flat-square&logo=javascript&logoColor=F7DF1E" />
-<img src="https://img.shields.io/badge/Python-0B0E14?style=flat-square&logo=python&logoColor=3776AB" />
-<img src="https://img.shields.io/badge/Java-0B0E14?style=flat-square&logo=openjdk&logoColor=F89820" />
-<img src="https://img.shields.io/badge/Dart-0B0E14?style=flat-square&logo=dart&logoColor=0175C2" />
-<img src="https://img.shields.io/badge/Kotlin-0B0E14?style=flat-square&logo=kotlin&logoColor=7F52FF" />
-<img src="https://img.shields.io/badge/PHP-0B0E14?style=flat-square&logo=php&logoColor=777BB4" />
-<img src="https://img.shields.io/badge/SQL-0B0E14?style=flat-square&logo=postgresql&logoColor=4169E1" />
+<img src="https://img.shields.io/badge/TypeScript-0B0E14?style=flat-square&logo=typescript&logoColor=3178C6" /> <img src="https://img.shields.io/badge/JavaScript-0B0E14?style=flat-square&logo=javascript&logoColor=F7DF1E" /> <img src="https://img.shields.io/badge/Python-0B0E14?style=flat-square&logo=python&logoColor=3776AB" /> <img src="https://img.shields.io/badge/Java-0B0E14?style=flat-square&logo=openjdk&logoColor=F89820" /> <img src="https://img.shields.io/badge/Dart-0B0E14?style=flat-square&logo=dart&logoColor=0175C2" /> <img src="https://img.shields.io/badge/Kotlin-0B0E14?style=flat-square&logo=kotlin&logoColor=7F52FF" /> <img src="https://img.shields.io/badge/PHP-0B0E14?style=flat-square&logo=php&logoColor=777BB4" /> <img src="https://img.shields.io/badge/SQL-0B0E14?style=flat-square&logo=postgresql&logoColor=4169E1" />
 
 **Frontend**
 
-<img src="https://img.shields.io/badge/React-0B0E14?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Next.js-0B0E14?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" />
-<img src="https://img.shields.io/badge/Vue_3-0B0E14?style=flat-square&logo=vuedotjs&logoColor=4FC08D" />
-<img src="https://img.shields.io/badge/Tailwind-0B0E14?style=flat-square&logo=tailwindcss&logoColor=06B6D4" />
-<img src="https://img.shields.io/badge/Flutter-0B0E14?style=flat-square&logo=flutter&logoColor=02569B" />
-<img src="https://img.shields.io/badge/Pinia-0B0E14?style=flat-square&logo=vuedotjs&logoColor=FFD859" />
+<img src="https://img.shields.io/badge/React-0B0E14?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Next.js-0B0E14?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" /> <img src="https://img.shields.io/badge/Vue_3-0B0E14?style=flat-square&logo=vuedotjs&logoColor=4FC08D" /> <img src="https://img.shields.io/badge/Tailwind-0B0E14?style=flat-square&logo=tailwindcss&logoColor=06B6D4" /> <img src="https://img.shields.io/badge/Flutter-0B0E14?style=flat-square&logo=flutter&logoColor=02569B" /> <img src="https://img.shields.io/badge/Pinia-0B0E14?style=flat-square&logo=vuedotjs&logoColor=FFD859" />
 
 **Backend & Data**
 
-<img src="https://img.shields.io/badge/Node.js-0B0E14?style=flat-square&logo=nodedotjs&logoColor=5FA04E" />
-<img src="https://img.shields.io/badge/Spring_Boot-0B0E14?style=flat-square&logo=springboot&logoColor=6DB33F" />
-<img src="https://img.shields.io/badge/Flask-0B0E14?style=flat-square&logo=flask&logoColor=FFFFFF" />
-<img src="https://img.shields.io/badge/Django-0B0E14?style=flat-square&logo=django&logoColor=44B78B" />
-<img src="https://img.shields.io/badge/MongoDB-0B0E14?style=flat-square&logo=mongodb&logoColor=47A248" />
-<img src="https://img.shields.io/badge/PostgreSQL-0B0E14?style=flat-square&logo=postgresql&logoColor=4169E1" />
-<img src="https://img.shields.io/badge/MySQL-0B0E14?style=flat-square&logo=mysql&logoColor=4479A1" />
-<img src="https://img.shields.io/badge/Supabase-0B0E14?style=flat-square&logo=supabase&logoColor=3FCF8E" />
-<img src="https://img.shields.io/badge/Firebase-0B0E14?style=flat-square&logo=firebase&logoColor=FFCA28" />
+<img src="https://img.shields.io/badge/Node.js-0B0E14?style=flat-square&logo=nodedotjs&logoColor=5FA04E" /> <img src="https://img.shields.io/badge/Spring_Boot-0B0E14?style=flat-square&logo=springboot&logoColor=6DB33F" /> <img src="https://img.shields.io/badge/Flask-0B0E14?style=flat-square&logo=flask&logoColor=FFFFFF" /> <img src="https://img.shields.io/badge/Django-0B0E14?style=flat-square&logo=django&logoColor=44B78B" /> <img src="https://img.shields.io/badge/MongoDB-0B0E14?style=flat-square&logo=mongodb&logoColor=47A248" /> <img src="https://img.shields.io/badge/PostgreSQL-0B0E14?style=flat-square&logo=postgresql&logoColor=4169E1" /> <img src="https://img.shields.io/badge/MySQL-0B0E14?style=flat-square&logo=mysql&logoColor=4479A1" /> <img src="https://img.shields.io/badge/Supabase-0B0E14?style=flat-square&logo=supabase&logoColor=3FCF8E" /> <img src="https://img.shields.io/badge/Firebase-0B0E14?style=flat-square&logo=firebase&logoColor=FFCA28" />
 
 **AI & Tooling**
 
-<img src="https://img.shields.io/badge/PyTorch-0B0E14?style=flat-square&logo=pytorch&logoColor=EE4C2C" />
-<img src="https://img.shields.io/badge/TensorFlow-0B0E14?style=flat-square&logo=tensorflow&logoColor=FF6F00" />
-<img src="https://img.shields.io/badge/Pandas-0B0E14?style=flat-square&logo=pandas&logoColor=FFFFFF" />
-<img src="https://img.shields.io/badge/NumPy-0B0E14?style=flat-square&logo=numpy&logoColor=4DABCF" />
-<img src="https://img.shields.io/badge/Docker-0B0E14?style=flat-square&logo=docker&logoColor=2496ED" />
-<img src="https://img.shields.io/badge/Vercel-0B0E14?style=flat-square&logo=vercel&logoColor=FFFFFF" />
-<img src="https://img.shields.io/badge/Git-0B0E14?style=flat-square&logo=git&logoColor=F05032" />
-<img src="https://img.shields.io/badge/Figma-0B0E14?style=flat-square&logo=figma&logoColor=F24E1E" />
+<img src="https://img.shields.io/badge/PyTorch-0B0E14?style=flat-square&logo=pytorch&logoColor=EE4C2C" /> <img src="https://img.shields.io/badge/TensorFlow-0B0E14?style=flat-square&logo=tensorflow&logoColor=FF6F00" /> <img src="https://img.shields.io/badge/Pandas-0B0E14?style=flat-square&logo=pandas&logoColor=FFFFFF" /> <img src="https://img.shields.io/badge/NumPy-0B0E14?style=flat-square&logo=numpy&logoColor=4DABCF" /> <img src="https://img.shields.io/badge/Docker-0B0E14?style=flat-square&logo=docker&logoColor=2496ED" /> <img src="https://img.shields.io/badge/Vercel-0B0E14?style=flat-square&logo=vercel&logoColor=FFFFFF" /> <img src="https://img.shields.io/badge/Git-0B0E14?style=flat-square&logo=git&logoColor=F05032" /> <img src="https://img.shields.io/badge/Figma-0B0E14?style=flat-square&logo=figma&logoColor=F24E1E" />
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
