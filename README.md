@@ -30,7 +30,7 @@
 ```ts
 const abdurRafay = {
   role:     "Full-Stack Developer & AI Engineer",
-  based_in: "Shenzhen, China",
+  based_in: "Lahore, Pakistan",
   studying: "Software Technology @ SUIT",
   working:  "Teaching Assistant & Full-Stack Developer",
   focus:    ["web platforms", "mobile apps", "applied AI"],
